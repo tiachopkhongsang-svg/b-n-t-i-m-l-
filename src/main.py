@@ -1,11 +1,23 @@
-def ten_ham_cua_ban(tham_so_1, tham_so_2):
-    """Mô tả ngắn gọn chức năng của hàm.
+"""
+Project: Phenikaa GitHub Assignment
+Author: Nhat Minh
+Description: Basic Python functions for group assignment.
+"""
+
+def calculate_sum(a, b):
+    """
+    Calculate the sum of two numbers.
 
     Args:
-        tham_so_1: Mô tả tham số 1.
-        tham_so_2: Mô tả tham số 2.
+        a: First number.
+        b: Second number.
 
     Returns:
-        Mô tả kết quả trả về.
+        The sum of a and b.
     """
-    pass
+    return a + b
+
+
+if __name__ == "__main__":
+    result = calculate_sum(10, 20)
+    print("Result:", result)
